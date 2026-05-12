@@ -1,0 +1,162 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap');
+
+@layer base {
+  *, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #141f14;
+    color: #e8f0e8;
+    font-family: 'Inter', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+@layer components {
+  /* Section title with bracket style */
+  .section-heading {
+    display: inline-block;
+    position: relative;
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #e8f0e8;
+    padding: 0 4px;
+  }
+
+  .section-heading::before {
+    content: '';
+    position: absolute;
+    left: -8px;
+    top: 0;
+    bottom: 0;
+    width: 3px;
+    background-color: #c9a84c;
+    border-radius: 2px;
+  }
+
+  .section-heading::after {
+    content: '';
+    position: absolute;
+    right: -8px;
+    top: 0;
+    bottom: 0;
+    width: 3px;
+    background-color: #c9a84c;
+    border-radius: 2px;
+  }
+
+  /* Dark card base */
+  .dark-card {
+    background-color: #1e2d1e;
+    border: 1px solid #2a3d2a;
+    border-radius: 16px;
+    overflow: hidden;
+  }
+
+  /* Explore button */
+  .btn-explore {
+    display: inline-flex;
+    align-items: center;
+    padding: 6px 16px;
+    border: 1px solid #e8f0e8;
+    border-radius: 6px;
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: #e8f0e8;
+    background: transparent;
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+
+  .btn-explore:hover {
+    background-color: rgba(255,255,255,0.08);
+  }
+
+  /* Buy Now button */
+  .btn-buy {
+    display: inline-flex;
+    align-items: center;
+    padding: 6px 14px;
+    border: 1px solid #e8f0e8;
+    border-radius: 6px;
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: #e8f0e8;
+    background: transparent;
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+
+  .btn-buy:hover {
+    background-color: rgba(255,255,255,0.1);
+  }
+
+  /* Cart icon button */
+  .btn-cart {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    border: 1px solid #e8f0e8;
+    border-radius: 6px;
+    color: #e8f0e8;
+    background: transparent;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    flex-shrink: 0;
+  }
+
+  .btn-cart:hover {
+    background-color: rgba(255,255,255,0.1);
+  }
+}
+
+/* Star ratings gold */
+.star {
+  color: #c9a84c;
+}
+
+/* Slider dots */
+.dot {
+  width: 20px;
+  height: 4px;
+  border-radius: 2px;
+  background-color: #e8f0e8;
+  opacity: 0.4;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+.dot.active {
+  opacity: 1;
+  width: 28px;
+}
+
+/* Navbar blur */
+.navbar-blur {
+  background: rgba(20, 31, 20, 0.92);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+/* Hamburger lines */
+.ham-line {
+  display: block;
+  width: 20px;
+  height: 2px;
+  background-color: #e8f0e8;
+  border-radius: 1px;
+  transition: all 0.3s ease;
+}
